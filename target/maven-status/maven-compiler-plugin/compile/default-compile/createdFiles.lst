@@ -1,0 +1,7 @@
+com\juaracoding\App.class
+com\juaracoding\pages\LoginPage.class
+com\juaracoding\utils\Utils.class
+com\juaracoding\pages\WebTablesPage.class
+com\juaracoding\drivers\WebDriverSingleton.class
+com\juaracoding\pages\MenuPage.class
+com\juaracoding\pages\PracticeFormPage.class
